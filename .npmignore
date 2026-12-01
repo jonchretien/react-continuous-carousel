@@ -3,5 +3,5 @@
 tests/
 src/
 tsconfig.json
-tsup.config.ts
+tsdown.config.ts
 vitest.config.ts
